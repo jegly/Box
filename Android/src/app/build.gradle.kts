@@ -145,7 +145,7 @@ dependencies {
 }
 
 protobuf {
-  protoc { artifact = "com.google.protobuf:protoc:4.36.2" }
+  protoc { artifact = "com.google.protobuf:protoc:4.37.0" }
   generateProtoTasks { all().forEach { it.plugins { create("java") { option("lite") } } } }
 }
 
