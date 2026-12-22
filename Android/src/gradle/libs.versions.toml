@@ -18,7 +18,7 @@ gson = "2.15.0"
 lifecycleProcess = "2.8.7"
 webkit = "1.18.0"
 protobuf = "0.10.1"
-protobufJavaLite = "4.37.0"
+protobufJavaLite = "4.37.1"
 #noinspection GradleDependency
 litertlm = "0.10.0"
 commonmark = "1.0.0-alpha05"
